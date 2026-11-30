@@ -12,6 +12,20 @@ The application uses a trained Random Forest Classifier to estimate the probabil
 
 Users can enter applicant information, assess credit risk, view prediction results, and understand which features influence the model's prediction through Explainable AI.
 
+## 📦 Download Project
+
+You can download the complete project as a compressed RAR file:
+
+**[⬇️ Download Credit Risk Assessment App (.rar)]**
+Link : https://drive.google.com/file/d/1vNZAWfoKVOJqjbqBH3m4yoByT6LYLyZJ/view?usp=sharing
+
+After downloading:
+
+1. Extract the RAR file.
+2. Open the project folder in VS Code.
+3. Follow the Installation and Setup instructions.
+4. Run the Streamlit application.
+
 ## ✨ Key Features
 
 - **Interactive Dashboard:** Displays credit risk statistics and model performance.
