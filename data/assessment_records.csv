@@ -1,0 +1,7 @@
+Assessment Date,Applicant Name,Phone Number,Age,Annual Income,Home Ownership,Employment Length,Loan Intent,Loan Grade,Loan Amount,Interest Rate,Loan-to-Income Ratio,Credit History,Previous Default,Default Probability (%),Prediction,Risk Category
+2026-11-29 18:36:06,sdgdfgd,4556546456456,25,60000,RENT,2.0,EDUCATION,A,10000,11.5,0.16666666666666666,3,N,9.36,Not Likely to Default,Low Risk
+2026-11-29 18:37:53,aslam,03098249570,67,5000,RENT,45.0,HOMEIMPROVEMENT,A,100000,9.0,20.0,3,N,97.05,Likely to Default,High Risk
+2026-11-29 18:42:53,Aslam,53534534,67,60000,RENT,50.0,MEDICAL,A,100000,9.0,1.6666666666666667,3,N,97.96,Likely to Default,High Risk
+2026-11-29 18:45:47,Aslam,53534534,25,60000,RENT,2.0,EDUCATION,A,10000,11.5,0.16666666666666666,3,N,9.36,Not Likely to Default,Low Risk
+2026-11-29 18:48:10,fghfg,75675675,25,60000,RENT,2.0,EDUCATION,A,10000,11.5,0.16666666666666666,3,N,9.36,Not Likely to Default,Low Risk
+2026-11-30 10:28:59,Suleman Aslam,03098249570,25,1200000,OWN,3.0,HOMEIMPROVEMENT,C,500000,9.0,0.4166666666666667,8,N,16.62,Not Likely to Default,Low Risk
